@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5175,
     strictPort: true,
     proxy: {
-      "/api": "http://localhost:5050",
+      "/api": "https://try-backend-mliw.onrender.com",
     },
   },
 });
